@@ -15,5 +15,8 @@ Agent Action is a 3D based puzzle sequence where players take control of an agen
 * Comical designs
 
 # 3) GAME OBJECTIVES
+The player must get through 5 different levels with increasing difficulty and avoid the vision of enemies to get through the end by timing when said enemies turn around and etc. There is an "elevator exit" to reach to escape.
 
+# 4) THE PREMISE
+You are an agent who has been spying on a rival agency when you receive information that your cover has been blown and you must evac through the building. You are told that you would need to go through all floors while avoiding security and traps that would become more apparent as you go down each floor. Now, you must escape or risk capture.
     
