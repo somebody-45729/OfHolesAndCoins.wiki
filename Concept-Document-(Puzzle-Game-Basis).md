@@ -12,7 +12,7 @@ Agent Action is a 3D based puzzle sequence where players take control of an agen
 ## 2.1) Unique aspects
 * Simple design
 * Some brain power needed
-* Comical designs
+* Comical appearances
 
 # 3) GAME OBJECTIVES
 The player must get through 5 different levels with increasing difficulty and avoid the vision of enemies to get through the end by timing when said enemies turn around and etc. There is an "elevator exit" to reach to escape.
