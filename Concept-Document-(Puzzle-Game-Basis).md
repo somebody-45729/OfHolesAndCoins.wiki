@@ -1,3 +1,9 @@
+* [Link Text](https://github.com/somebody-45729/OfHolesAndCoins/wiki/Concept-Document-%28Puzzle-Game-Basis%29/_edit#1-game-overview)
+> * 
+* Game Features
+* Game Objectives
+* The Premise
+
 # 1) GAME OVERVIEW
 * **TITLE:** Of Holes and Coins
 * **PLATFORM:** PC Standalone
