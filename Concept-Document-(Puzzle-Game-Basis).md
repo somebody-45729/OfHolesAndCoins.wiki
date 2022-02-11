@@ -11,11 +11,15 @@
 * **GENRE:** Puzzle
 * **RATING:** (E) ESRB
 * **TARGET:** Casual (ages 8 - 12)
-# 1.1: High Concept
+## 1.1: High Concept
 A 3D based puzzle movement game where you, the player, control a sphere character that is collecting coins. However, once they start moving, they can't stop until a barrier is hit. While This may seem easy enough, there are plenty of pitfalls here and there to make you start over, so be thoughtful on where you go. 
 > Knowing is half the battle.
 
 # 2: GAME FEATURES
+* Tile setting
+* Square environment
+* Collection-based puzzle
+* Falling mechanics
 ## 2.1) Unique aspects
 * Simple design
 * Some brain power needed
