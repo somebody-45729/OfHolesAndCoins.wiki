@@ -19,11 +19,11 @@ A 3D based puzzle movement game where you, the player, control a sphere characte
 ## 2.1) Unique aspects
 * Simple design
 * Some brain power needed
-* Comical appearances (the round character in particular)
+* Comical appearances (the round character in particular) (Aimed towards adding a comical scream of some kind when falling into pit)
 
 # 3: GAME OBJECTIVES
 The player must get through 5 different levels with increasing difficulty and avoid numerous holes in order to collect all the coins without dropping in.
 
 # 4: THE PREMISE
-You collect coins. That's it. Watch your step though since you may fall in.
+When your character moves, they don't stop till they hit something (say an edge of boundary or a fence) and will keep going in that singular direction. The objective is to collect all the coins in the field, but there are numerous pitfalls as the levels progress further and further on, so it can be easy to fall is there is no consideration in movement.
     
